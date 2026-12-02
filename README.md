@@ -8,9 +8,7 @@ LLM 코딩 에이전트(Claude Code)를 활용해 개발했습니다.
 - 정리는 기본이 **미리보기(dry-run)**이고, 실행해도 바로 삭제하지 않고 **격리 폴더로 이동**합니다. `undo`로 복구할 수 있습니다.
 - 결과를 **그래프가 포함된 HTML 리포트**로 저장합니다.
 
-![리포트 예시](docs/images/report.png)
-
-📑 **발표 자료:** [docs/presentation.pptx](docs/presentation.pptx) (9장, 발표자 노트 포함. 생성 스크립트: [docs/slides/build_pptx.py](docs/slides/build_pptx.py))
+📑 **발표 자료:** [2025300926이재욱_발표자료.pdf)
 
 ---
 
