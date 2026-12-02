@@ -8,7 +8,7 @@ LLM 코딩 에이전트(Claude Code)를 활용해 개발했습니다.
 - 정리는 기본이 **미리보기(dry-run)**이고, 실행해도 바로 삭제하지 않고 **격리 폴더로 이동**합니다. `undo`로 복구할 수 있습니다.
 - 결과를 **그래프가 포함된 HTML 리포트**로 저장합니다.
 
-📑 **발표 자료:** [2025300926이재욱_발표자료.pdf)
+📑 **발표 자료:** [2025300926이재욱_발표자료.pdf](2025300926이재욱_발표자료.pdf)
 
 ---
 
@@ -59,7 +59,7 @@ school_project/
 ├── tools/make_sample_data.py  샘플 데이터 생성기
 ├── tests/test_pccleaner.py    pytest 테스트 13개
 ├── docs/prompt_log.md         LLM 활용 및 디버깅 기록
-├── docs/presentation.pptx     발표 자료 (생성: docs/slides/build_pptx.py)
+├── 2025300926이재욱_발표자료.pdf  발표 자료
 └── .github/workflows/ci.yml   GitHub Actions (lint + test)
 ```
 
